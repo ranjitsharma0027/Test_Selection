@@ -8,4 +8,7 @@ def divide(a, b):
         raise ValueError("Can not devide by Zero")
     return a/b
 
-
+def substract(a, b):
+    print(".... substracting two numbers ...")
+    return a-b
+    
